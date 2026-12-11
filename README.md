@@ -106,3 +106,16 @@ The QR code generator is loaded from the cdnjs-hosted QRCode.js library, so the 
 ## Branding asset
 
 The supplied ZIP did not contain an official Foursquare Gospel Church logo. The interface currently uses the NOFPASS monogram/wordmark and the church/district name as text. Replace or supplement the monogram with the approved church logo when that image file is available; no unofficial church logo has been fabricated.
+
+## Separate raffle TV presentation
+
+The raffle page supports a second, full-screen display for a TV or projector connected to the administrator's laptop.
+
+1. Sign in to the administrator portal and open **Raffle draw**.
+2. Click **Open TV presentation**. If the browser blocks the new window, allow pop-ups for the NOFPASS site and click again.
+3. Move the presentation window to the TV/projector screen. Use an extended desktop display rather than mirroring if you want to keep the controls on the laptop.
+4. Click **Enter full screen** on the TV page (or press F11).
+5. Return to the laptop's raffle page and click **Draw a winner**. The server selects and records the winner immediately; the TV then runs a 20-second reveal countdown and displays the exact winner returned by the server.
+6. Use **Draw next winner** on the laptop for subsequent draws. The TV remains on the revealed winner until the next draw begins.
+
+The two pages synchronize through the browser's `BroadcastChannel` API, with a same-origin local-storage event fallback. Open both pages in the same browser and browser profile. The TV page verifies the administrator session and contains no draw controls. It displays only the winner's name and registration code. If the TV page is refreshed, it can restore the most recent presentation message from that browser's local storage.

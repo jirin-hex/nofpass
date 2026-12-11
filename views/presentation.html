@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17111d">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Night of Feast '26 — Raffle Presentation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body class="presentation-page">
+  <main class="presentation-shell">
+    <div class="presentation-orbit orbit-one"></div>
+    <div class="presentation-orbit orbit-two"></div>
+    <div class="presentation-grain"></div>
+    <header class="presentation-header">
+      <div class="presentation-brand"><span class="brand-mark">N</span><span>NOFPASS</span></div>
+      <div class="presentation-event">FOURSQUARE GOSPEL CHURCH <span>·</span> WARRI CENTRAL MISSIONARY DISTRICT</div>
+      <button class="presentation-fullscreen" id="fullscreenButton" type="button">Enter full screen</button>
+    </header>
+
+    <section class="presentation-content" aria-live="polite">
+      <div class="presentation-eyebrow" id="presentationEyebrow">NIGHT OF FEAST '26</div>
+      <div class="presentation-rule"><span></span><i>✦</i><span></span></div>
+      <div id="presentationIdle" class="presentation-state">
+        <p class="presentation-overline">THE OFFICIAL RAFFLE DRAW</p>
+        <h1 class="presentation-title serif">A moment of<br><em>expectation.</em></h1>
+        <p class="presentation-copy">One name. One unforgettable moment.<br>Get ready for the next winner.</p>
+        <div class="presentation-seal">✧</div>
+        <div class="presentation-waiting"><span></span> WAITING FOR THE NEXT DRAW</div>
+      </div>
+
+      <div id="presentationDrawing" class="presentation-state" hidden>
+        <p class="presentation-overline">THE MOMENT IS HERE</p>
+        <h1 class="presentation-title serif">Someone is about<br>to be <em>celebrated.</em></h1>
+        <p class="presentation-copy">The official draw has been completed.<br>The winning name will be revealed shortly.</p>
+        <div class="presentation-countdown" id="presentationCountdown">20</div>
+        <div class="presentation-count-label">GET READY</div>
+        <div class="presentation-progress"><span id="presentationProgress"></span></div>
+        <div class="presentation-waiting"><span></span> REVEAL IN PROGRESS</div>
+      </div>
+
+      <div id="presentationWinner" class="presentation-state" hidden>
+        <p class="presentation-overline">THE WINNER OF NIGHT OF FEAST '26</p>
+        <div class="winner-crown">✦</div>
+        <h1 class="presentation-winner-name serif" id="presentationWinnerName">Winner's name</h1>
+        <p class="presentation-copy">Congratulations! You are a winner.</p>
+        <div class="presentation-code-label">REGISTRATION CODE</div>
+        <div class="presentation-winner-code" id="presentationWinnerCode">0000</div>
+        <div class="presentation-confetti" aria-hidden="true"><i>✦</i><i>✧</i><i>✦</i><i>✧</i><i>✦</i><i>✧</i></div>
+      </div>
+
+      <div id="presentationError" class="presentation-state" hidden>
+        <p class="presentation-overline">DRAW NOT COMPLETED</p>
+        <h1 class="presentation-title serif">Please stand by.</h1>
+        <p class="presentation-copy" id="presentationErrorMessage">The draw could not be completed. The administrator will try again.</p>
+      </div>
+      <div class="presentation-footer">NIGHT OF FEAST <span>'26</span><b>·</b> OFFICIAL RAFFLE PRESENTATION</div>
+    </section>
+  </main>
+  <script src="/js/presentation.js" defer></script>
+</body>
+</html>

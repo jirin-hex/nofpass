@@ -79,6 +79,10 @@ app.get('/admin/login', (req, res) => res.sendFile(path.join(viewsDirectory, 'lo
 app.get('/admin', (req, res) => res.sendFile(path.join(viewsDirectory, 'dashboard.html')));
 app.get('/admin/attendees', (req, res) => res.sendFile(path.join(viewsDirectory, 'attendees.html')));
 app.get('/admin/raffle', (req, res) => res.sendFile(path.join(viewsDirectory, 'raffle.html')));
+app.get('/admin/presentation', (req, res) => {
+  res.setHeader('Cache-Control', 'no-store');
+  res.sendFile(path.join(viewsDirectory, 'presentation.html'));
+});
 app.get('/admin/winners', (req, res) => res.sendFile(path.join(viewsDirectory, 'winners.html')));
 
 // API routes
